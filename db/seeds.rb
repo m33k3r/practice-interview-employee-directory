@@ -1,4 +1,4 @@
-if Employee.none?
+if Rails.env.development? && Employee.none?
   Employee.create!(name: "Ana Park", department: "Design", location: "Columbus", favorite: false)
   Employee.create!(name: "Sam Rivera", department: "Engineering", location: "Denver", favorite: true)
   Employee.create!(name: "Anabel Chen", department: "Engineering", location: "Columbus", favorite: false)

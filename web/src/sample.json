@@ -1,0 +1,8 @@
+[
+  {"id": 1, "name": "Ana Park", "department": "Design", "location": "Columbus", "favorite": false},
+  {"id": 2, "name": "Sam Rivera", "department": "Engineering", "location": "Denver", "favorite": true},
+  {"id": 3, "name": "Anabel Chen", "department": "Engineering", "location": "Columbus", "favorite": false},
+  {"id": 4, "name": "Jordan Patel", "department": "Operations", "location": "Denver", "favorite": false},
+  {"id": 5, "name": "Lee Park", "department": "Design", "location": "Austin", "favorite": true},
+  {"id": 6, "name": "Rory James", "department": "Operations", "location": "Austin", "favorite": false}
+]
